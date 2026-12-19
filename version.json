@@ -1,0 +1,6 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apk": "https://github.com/amtv-player/abumuneer-vpn/releases/latest/download/abumuneer-vpn.apk",
+  "notes": "أول إصدار من أبو منير VPN: اتصال WireGuard، ستة سيرفرات WARP مجانية، استيراد كونفك (لصق/ملف/QR)، فحص اتصال، تحديث تلقائي."
+}
